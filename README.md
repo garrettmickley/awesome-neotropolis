@@ -1,10 +1,10 @@
 # Awesome Neotropolis [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> People, projects, and useful resources from Neotropolis and its community.
+> An unofficial fan directory celebrating the people, projects, and resources of the Neotropolis community.
+
+**An unofficial community project.** This directory is assembled and maintained by fans. It is not affiliated with, authorized, approved, sponsored, or endorsed by Neotropolis, its Story Team, Wasteland Weekend, Wasteland World, or their organizers.
 
 Some of Neo's best work is scattered across small websites, build logs, music pages, and videos that deserve more eyes. This list brings those links together so you can find your way in, revisit a favorite corner of the city, and meet the people who keep building it.
-
-**An unofficial community project.** This directory is assembled and maintained by fans. It is not affiliated with, authorized, approved, sponsored, or endorsed by Neotropolis, Wasteland Weekend, Wasteland World, or their organizers.
 
 AI-powered tools, including search engines such as Google, were used to assist with research for this directory. Community contributions, firsthand knowledge, and corrections are encouraged.
 
@@ -110,7 +110,7 @@ Begin with the official setting, then explore the stories people have built arou
 
 - [Official Neotropolis Glossary, v1.1](https://static1.squarespace.com/static/5df7187fe2491c0b70bdad2f/t/67eef3a7f7c0ad009fea7057/1743713192065/Neotropolis%2BGlossary%2BV1.1.pdf) - The March 2025 reference to the setting's names, places, organizations, and terminology. PDF.
 - [N3: Neotropolis News Network](https://www.youtube.com/playlist?list=PLuZ2cAdXQ7nRuXkTM8Ms3r-OLzyXHHzeZ) - The official in-world news playlist: a way to hear the city's story in its own voices.
-- [Awesome Neotropolis Lore](https://github.com/garrettmickley/awesome-neotropolis-lore) - A companion fan directory for a deeper trip through official lore, faction publications, interviews, and stories from different years. Maintained by this directory's creator.
+- [Awesome Neotropolis Lore](https://github.com/garrettmickley/awesome-neotropolis-lore) - An unofficial, fan-maintained directory of links to official Neotropolis lore created and curated by the Story Team, alongside unofficial faction stories, character histories, interviews, and community creations. Maintained by this directory's creator.
 
 ## Attendee Guides and Desert Preparation
 
